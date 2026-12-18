@@ -1,0 +1,348 @@
+{
+  "timestamp": "2026-09-12T00:57:25.562117+00:00",
+  "cities": [
+    {
+      "city": "NYC",
+      "name": "New York (Central Park)",
+      "status": "POSITION_ALREADY_ACTIVE",
+      "forecast": {
+        "2026-09-11": {
+          "mean": 81.3,
+          "sigma": 1.3
+        },
+        "2026-09-12": {
+          "mean": 78.3,
+          "sigma": 1.3
+        },
+        "2026-09-13": {
+          "mean": 81.7,
+          "sigma": 3.44
+        },
+        "2026-09-14": {
+          "mean": 77.0,
+          "sigma": 2.07
+        },
+        "2026-09-15": {
+          "mean": 73.7,
+          "sigma": 2.15
+        },
+        "2026-09-16": {
+          "mean": 80.3,
+          "sigma": 2.97
+        },
+        "2026-09-17": {
+          "mean": 82.8,
+          "sigma": 5.3
+        }
+      },
+      "top_candidate": {
+        "city": "NYC",
+        "ticker": "KXHIGHNY-26SEP11-T86",
+        "bracket": "[>, 86]",
+        "target_date": "2026-09-17",
+        "forecast_mu": 82.82,
+        "forecast_sigma": 5.3,
+        "p_model": 27.4,
+        "bid": 0,
+        "ask": 0,
+        "ask_qty": 0,
+        "edge": -72.6,
+        "is_open": false
+      }
+    },
+    {
+      "city": "CHI",
+      "name": "Chicago (Midway)",
+      "status": "POSITION_ALREADY_ACTIVE",
+      "forecast": {
+        "2026-09-11": {
+          "mean": 80.4,
+          "sigma": 1.3
+        },
+        "2026-09-12": {
+          "mean": 85.3,
+          "sigma": 1.3
+        },
+        "2026-09-13": {
+          "mean": 74.9,
+          "sigma": 2.14
+        },
+        "2026-09-14": {
+          "mean": 72.7,
+          "sigma": 2.42
+        },
+        "2026-09-15": {
+          "mean": 84.6,
+          "sigma": 4.4
+        },
+        "2026-09-16": {
+          "mean": 78.7,
+          "sigma": 6.58
+        },
+        "2026-09-17": {
+          "mean": 79.0,
+          "sigma": 7.39
+        }
+      },
+      "top_candidate": {
+        "city": "CHI",
+        "ticker": "KXHIGHCHI-26SEP11-T76",
+        "bracket": "[<, 76]",
+        "target_date": "2026-09-17",
+        "forecast_mu": 79.02,
+        "forecast_sigma": 7.39,
+        "p_model": 34.1,
+        "bid": 0,
+        "ask": 0,
+        "ask_qty": 0,
+        "edge": -65.9,
+        "is_open": false
+      }
+    },
+    {
+      "city": "MIA",
+      "name": "Miami (Int'l Airport)",
+      "status": "POSITION_ALREADY_ACTIVE",
+      "forecast": {
+        "2026-09-11": {
+          "mean": 88.1,
+          "sigma": 1.3
+        },
+        "2026-09-12": {
+          "mean": 89.0,
+          "sigma": 1.3
+        },
+        "2026-09-13": {
+          "mean": 87.7,
+          "sigma": 1.71
+        },
+        "2026-09-14": {
+          "mean": 88.8,
+          "sigma": 1.3
+        },
+        "2026-09-15": {
+          "mean": 88.4,
+          "sigma": 1.3
+        },
+        "2026-09-16": {
+          "mean": 87.3,
+          "sigma": 1.3
+        },
+        "2026-09-17": {
+          "mean": 87.4,
+          "sigma": 1.38
+        }
+      },
+      "top_candidate": {
+        "city": "MIA",
+        "ticker": "KXHIGHMIA-26SEP11-B86.5",
+        "bracket": "[86, 87]",
+        "target_date": "2026-09-17",
+        "forecast_mu": 87.43,
+        "forecast_sigma": 1.38,
+        "p_model": 22.7,
+        "bid": 0,
+        "ask": 0,
+        "ask_qty": 0,
+        "edge": -77.3,
+        "is_open": false
+      }
+    },
+    {
+      "city": "AUS",
+      "name": "Austin (Bergstrom)",
+      "status": "POSITION_ALREADY_ACTIVE",
+      "forecast": {
+        "2026-09-11": {
+          "mean": 101.1,
+          "sigma": 1.8
+        },
+        "2026-09-12": {
+          "mean": 101.3,
+          "sigma": 2.18
+        },
+        "2026-09-13": {
+          "mean": 99.9,
+          "sigma": 2.17
+        },
+        "2026-09-14": {
+          "mean": 99.8,
+          "sigma": 2.46
+        },
+        "2026-09-15": {
+          "mean": 101.1,
+          "sigma": 2.39
+        },
+        "2026-09-16": {
+          "mean": 97.9,
+          "sigma": 3.3
+        },
+        "2026-09-17": {
+          "mean": 96.0,
+          "sigma": 3.29
+        }
+      },
+      "top_candidate": {
+        "city": "AUS",
+        "ticker": "KXHIGHAUS-26SEP11-T96",
+        "bracket": "[<, 96]",
+        "target_date": "2026-09-17",
+        "forecast_mu": 96.05,
+        "forecast_sigma": 3.29,
+        "p_model": 49.5,
+        "bid": 0,
+        "ask": 0,
+        "ask_qty": 0,
+        "edge": -50.5,
+        "is_open": false
+      }
+    },
+    {
+      "city": "DEN",
+      "name": "Denver (Int'l Airport)",
+      "status": "NO_LIQUIDITY (Best: [<, 87] Fair: 95.4\u00a2 No Ask)",
+      "forecast": {
+        "2026-09-11": {
+          "mean": 88.0,
+          "sigma": 1.3
+        },
+        "2026-09-12": {
+          "mean": 83.8,
+          "sigma": 2.63
+        },
+        "2026-09-13": {
+          "mean": 90.5,
+          "sigma": 2.01
+        },
+        "2026-09-14": {
+          "mean": 86.0,
+          "sigma": 2.11
+        },
+        "2026-09-15": {
+          "mean": 78.5,
+          "sigma": 5.27
+        },
+        "2026-09-16": {
+          "mean": 82.7,
+          "sigma": 4.98
+        },
+        "2026-09-17": {
+          "mean": 76.8,
+          "sigma": 6.07
+        }
+      },
+      "top_candidate": {
+        "city": "DEN",
+        "ticker": "KXHIGHDEN-26SEP11-T87",
+        "bracket": "[<, 87]",
+        "target_date": "2026-09-17",
+        "forecast_mu": 76.79,
+        "forecast_sigma": 6.07,
+        "p_model": 95.4,
+        "bid": 0,
+        "ask": 0,
+        "ask_qty": 0,
+        "edge": -4.6,
+        "is_open": false
+      }
+    },
+    {
+      "city": "PHX",
+      "name": "Phoenix (Sky Harbor)",
+      "status": "NO_LIQUIDITY (Best: [<, 103] Fair: 87.6\u00a2 No Ask)",
+      "forecast": {
+        "2026-09-11": {
+          "mean": 102.5,
+          "sigma": 1.74
+        },
+        "2026-09-12": {
+          "mean": 100.0,
+          "sigma": 1.84
+        },
+        "2026-09-13": {
+          "mean": 101.4,
+          "sigma": 1.71
+        },
+        "2026-09-14": {
+          "mean": 100.8,
+          "sigma": 2.33
+        },
+        "2026-09-15": {
+          "mean": 98.9,
+          "sigma": 2.61
+        },
+        "2026-09-16": {
+          "mean": 97.5,
+          "sigma": 2.76
+        },
+        "2026-09-17": {
+          "mean": 98.9,
+          "sigma": 3.55
+        }
+      },
+      "top_candidate": {
+        "city": "PHX",
+        "ticker": "KXHIGHTPHX-26SEP11-T103",
+        "bracket": "[<, 103]",
+        "target_date": "2026-09-17",
+        "forecast_mu": 98.91,
+        "forecast_sigma": 3.55,
+        "p_model": 87.6,
+        "bid": 0,
+        "ask": 0,
+        "ask_qty": 0,
+        "edge": -12.4,
+        "is_open": false
+      }
+    },
+    {
+      "city": "LAX",
+      "name": "Los Angeles (Int'l Airport)",
+      "status": "NO_LIQUIDITY (Best: [<, 78] Fair: 30.4\u00a2 No Ask)",
+      "forecast": {
+        "2026-09-11": {
+          "mean": 83.7,
+          "sigma": 1.3
+        },
+        "2026-09-12": {
+          "mean": 81.8,
+          "sigma": 1.3
+        },
+        "2026-09-13": {
+          "mean": 80.8,
+          "sigma": 1.3
+        },
+        "2026-09-14": {
+          "mean": 80.5,
+          "sigma": 1.51
+        },
+        "2026-09-15": {
+          "mean": 77.4,
+          "sigma": 1.4
+        },
+        "2026-09-16": {
+          "mean": 77.3,
+          "sigma": 1.81
+        },
+        "2026-09-17": {
+          "mean": 79.4,
+          "sigma": 2.65
+        }
+      },
+      "top_candidate": {
+        "city": "LAX",
+        "ticker": "KXHIGHLAX-26SEP11-T78",
+        "bracket": "[<, 78]",
+        "target_date": "2026-09-17",
+        "forecast_mu": 79.36,
+        "forecast_sigma": 2.65,
+        "p_model": 30.4,
+        "bid": 0,
+        "ask": 0,
+        "ask_qty": 0,
+        "edge": -69.6,
+        "is_open": false
+      }
+    }
+  ]
+}

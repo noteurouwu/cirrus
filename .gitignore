@@ -1,0 +1,15 @@
+# Secret server access keys
+*.pem
+# Secrets & credentials
+.env
+config.env
+*.env
+*.key
+*.pem
+kalshi_production.key
+
+# Python / virtual environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
